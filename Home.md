@@ -3,33 +3,6 @@
 Welcome to **Gorae** (고래) 🐋 — a cozy **Vim-inspired TUI librarian** for your PDF collection.
 This wiki covers setup, configuration, themes, and the everyday workflow.
 
-## Contents
-
-* [[Quick start](https://github.com/Han8931/gorae/wiki/_new#quick-start)](#quick-start)
-* [[Configuration](https://github.com/Han8931/gorae/wiki/_new#configuration)](#configuration)
-
-  * [[Config file location](https://github.com/Han8931/gorae/wiki/_new#config-file-location)](#config-file-location)
-  * [[Key settings](https://github.com/Han8931/gorae/wiki/_new#key-settings)](#key-settings)
-  * [[Helper folders](https://github.com/Han8931/gorae/wiki/_new#helper-folders)](#helper-folders)
-* [[Themes](https://github.com/Han8931/gorae/wiki/_new#themes)](#themes)
-
-  * [[Theme file path](https://github.com/Han8931/gorae/wiki/_new#theme-file-path)](#theme-file-path)
-  * [[Theme structure](https://github.com/Han8931/gorae/wiki/_new#theme-structure)](#theme-structure)
-  * [[Reloading themes](https://github.com/Han8931/gorae/wiki/_new#reloading-themes)](#reloading-themes)
-* [[File browsing](https://github.com/Han8931/gorae/wiki/_new#file-browsing)](#file-browsing)
-
-  * [[Navigation](https://github.com/Han8931/gorae/wiki/_new#navigation)](#navigation)
-  * [[Selection](https://github.com/Han8931/gorae/wiki/_new#selection)](#selection)
-  * [[Sorting](https://github.com/Han8931/gorae/wiki/_new#sorting)](#sorting)
-* [[Metadata and notes](https://github.com/Han8931/gorae/wiki/_new#metadata-and-notes)](#metadata-and-notes)
-* [[BibTeX](https://github.com/Han8931/gorae/wiki/_new#bibtex)](#bibtex)
-* [[arXiv metadata](https://github.com/Han8931/gorae/wiki/_new#arxiv-metadata)](#arxiv-metadata)
-* [[Favorites, To-read, reading states](https://github.com/Han8931/gorae/wiki/_new#favorites-to-read-reading-states)](#favorites-to-read-reading-states)
-* [[Search and filters](https://github.com/Han8931/gorae/wiki/_new#search-and-filters)](#search-and-filters)
-* [[Command palette and help](https://github.com/Han8931/gorae/wiki/_new#command-palette-and-help)](#command-palette-and-help)
-* [[Tips](https://github.com/Han8931/gorae/wiki/_new#tips)](#tips)
-
----
 
 ## Quick start
 
