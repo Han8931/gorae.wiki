@@ -1,6 +1,6 @@
 # Gorae Wiki
 
-Welcome to **Gorae** (고래) 🐋 — a cozy **Vim-inspired TUI librarian** for your PDF collection.
+Welcome to **Gorae** (고래) 🐋 — a cozy **Vim-inspired TUI librarian**.
 This wiki covers setup, configuration, themes, and the everyday workflow.
 
 
@@ -36,6 +36,7 @@ Common keys you'll likely set:
 * `pdf_viewer` — viewer command (e.g., `zathura`)
 * `notes_dir` — Markdown notes location
 * `theme_path` — path to your active theme file
+* `enable_mouse` — enable mouse inputs (currently support only scroll, double click (left click x2) and go back (right click)).
 
 
 ### Helper folders
@@ -104,6 +105,8 @@ Gorae's browsing is inspired by tools like `lf` and `ranger`, with Vim-style mov
 | `j` / `k`   | Move down / up           |
 | `l`         | Enter directory          |
 | `h`         | Go to parent directory   |
+| `yy`        | Yank bibtex              |
+| `yt`        | Yank in-text citation    |
 | `g`         | Go to top                |
 | `G`         | Go to bottom             |
 | `a`         | Create directory         |
@@ -136,31 +139,25 @@ Gorae's browsing is inspired by tools like `lf` and `ranger`, with Vim-style mov
 * `e` — open metadata editor for current PDF
   Inside the editor:
 
-  * `e` — edit inline
-  * `v` — open in external editor (`editor` setting)
+  * `e` — open in external editor (`editor` setting)
   * `n` — edit the Markdown note for the current PDF (`notes_dir`)
 
 ---
 
 ## BibTeX
 
-* `y` — copy BibTeX for the current file (cursor item)
+* `yy` — copy BibTeX for the current file (cursor item)
+* `yt` — copy in-text citation for the current file (cursor item)
 
 ---
 
-## arXiv metadata
+## Fetch arXiv / DOI metadata
 
-Fetch arXiv metadata via command mode:
-
-* `:arxiv <id> [files...]`
-
-Batch apply:
-
-* Select multiple files, then run:
-
-  * `:arxiv -v` — apply to selected files
-
-> Currently, **arXiv is the only supported source** for automatic metadata and BibTeX fetching.
+* Commands:
+    * `:autofetch [files...]` scans the current file (or specified files) for identifiers.
+* Batch apply:
+    * Select multiple files, then run:
+    * `:autofetch -v` applies to the current selection.
 
 ---
 
@@ -184,16 +181,26 @@ Batch apply:
 
 ## Search and filters
 
-### Search
 
-* `/` — open search. e.g., `/neural network`
+### 🔎 Search
 
-### Filters (flags)
+Press `/` to open search, then type your query.
 
-* `-t <title>`
-* `-y <year>`
-* `-a <author>`
-* `-c <content>`: this is the default setting. 
+You can scope the search with flags:
+
+- `-t <title>`     search in title
+- `-a <author>`    search in author
+- `-y <year>`      filter by year
+- `-c <keyword>`   search in full text (content)
+- `--tag <tag>`    filter by a single tag
+- `--tag <t1,t2>`  filter by multiple tags (comma-separated)
+
+**Examples**
+- `/ -t transformer`
+- `/ -a "Yoshua Bengio"`
+- `/ -y 2023 -t diffusion`
+- `/ -c attention`
+- `/ --tag llm,graph`
 
 ### Results view
 
@@ -209,6 +216,8 @@ Batch apply:
 | --- | ------------------------------- |
 | `F` | Show favorites                  |
 | `T` | Show to-read                    |
+
+you can use `yy` and `yt` in the quick filter window.
 
 ---
 
